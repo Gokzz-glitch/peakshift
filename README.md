@@ -14,6 +14,12 @@ Moving a flexible activity might reduce a demand peak, but a schedule can also c
 
 **First user:** Campus facilities manager; work with one facility and one scheduled device or comparable flexible load.
 
+## Where to start
+
+- **Team:** [Roadmap and milestone gates](docs/ROADMAP.md)
+- **Coding agents:** [Repository instructions](AGENTS.md)
+- **Current status:** planning only. The roadmap identifies the first build step and what must be confirmed before coding.
+
 ## Start here
 
 1. [Market research](docs/MARKET-RESEARCH.md)
